@@ -4,7 +4,7 @@ import ContactForm from "./components/ContactForm";
 function App() {
 
   return (
-    <main className="min-h-screen bg-[#DFF1E7] flex items-center justify-center px-4 py-10">
+    <main className="min-h-screen bg-[#DFF1E7] flex items-center justify-center px-4 py-16">
       <ContactForm />
     </main>
   );
